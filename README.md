@@ -1,5 +1,9 @@
 # apicheck
 
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Stdlib only](https://img.shields.io/badge/dependencies-stdlib%20only-B4232C?style=flat-square)
+![License: MIT](https://img.shields.io/badge/license-MIT-444?style=flat-square)
+
 A small web and API misconfiguration checker. It sends a handful of safe, read-only requests and reports missing security headers, cookie flags, open CORS, leftover sensitive files (`.git`, `.env`, backups), directory listing, verbose error pages, and endpoints that answer without authentication. Standard library only.
 
 > **This is a checker, not an exploit tool.** Every finding is an indicator to verify by hand — it tells you where to look, not that a vulnerability is proven. Only test systems you own or have written permission to test; a public target needs `--authorized`.
