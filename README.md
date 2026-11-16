@@ -15,7 +15,7 @@
 | **Kind** | Original |
 | **Status** | Active |
 | **Language** | Python |
-| **Requires** | Python 3.9+, no dependencies |
+| **Requires** | Python 3.10+, no dependencies |
 | **License** | MIT |
 | **Scope** | Authorized testing only |
 | **Skill area** | Web and API testing |
@@ -38,7 +38,7 @@ quickly, so the interesting manual work can start sooner.
 
 ## Requirements
 
-- Python 3.9 or newer
+- Python 3.10 or newer
 - No third-party packages — standard library only
 - Tried on: Arch Linux, Kali Linux
 
@@ -122,8 +122,8 @@ python3 -m unittest discover -s tests -v
 ```
 
 13 tests spin up two local servers — one deliberately misconfigured, one hardened — and assert the
-checker flags the first and stays quiet on the second. GitHub Actions runs them on Python 3.9,
-3.11 and 3.12.
+checker flags the first and stays quiet on the second. GitHub Actions runs them on Python 3.10,
+3.12 and 3.13.
 
 ## Limitations
 
