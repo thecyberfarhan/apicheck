@@ -48,7 +48,7 @@ class Vuln(BaseHTTPRequestHandler):
 class Safe(Vuln):
     server_version = "Safe"
     def do_GET(self):
-        self._send(200, b"ok", [("Content-Security-Policy", "default-src 'self'"), ("X-Content-Type-Options", "nosniff"),
+        self._send(200, b"<html>ok</html>", [("Content-Type", "text/html"), ("Content-Security-Policy", "default-src 'self'"), ("X-Content-Type-Options", "nosniff"),
                                 ("X-Frame-Options", "DENY"), ("Referrer-Policy", "no-referrer")])
 
     def do_OPTIONS(self):
